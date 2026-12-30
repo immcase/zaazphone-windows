@@ -129,9 +129,9 @@ public:
 	static constexpr char WindowIconPath[] = ":/data/image/logo.svg";
 	static constexpr char AppIconsPath[] = ":/data/image/";
 	static constexpr char ApplicationMinimalQtVersion[] = "6.10.0";
-	static constexpr char DefaultConferenceURI[] = ""; // Default for a Linphone account
+	static constexpr char DefaultConferenceURI[] = "";      // Default for a Linphone account
 	static constexpr char DefaultVideoConferenceURI[] = ""; // Default for a Linphone account
-	static constexpr char DefaultLimeServerURL[] = ""; // Default for a Linphone account
+	static constexpr char DefaultLimeServerURL[] = "";      // Default for a Linphone account
 
 	static constexpr char PathAssistantConfig[] = "/" EXECUTABLE_NAME "/assistant/";
 	static constexpr char PathAvatars[] = "/avatars/";

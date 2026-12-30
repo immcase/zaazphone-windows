@@ -69,9 +69,10 @@ bool AccountManager::login(QString username,
 	mustBeInLinphoneThread(log().arg(Q_FUNC_INFO));
 	auto core = CoreModel::getInstance()->getCore();
 	auto factory = linphone::Factory::get();
-	QString assistantFile = (!QString::compare(domain, Constants::LinphoneDomain, Qt::CaseInsensitive) || domain.isEmpty())
-	                            ? "use-app-sip-account.rc"
-	                            : "use-other-sip-account.rc";
+	QString assistantFile =
+	    (!QString::compare(domain, Constants::LinphoneDomain, Qt::CaseInsensitive) || domain.isEmpty())
+	        ? "use-app-sip-account.rc"
+	        : "use-other-sip-account.rc";
 	auto account = createAccount(assistantFile);
 	auto params = account->getParams()->clone();
 	// Sip address.
