@@ -4,6 +4,14 @@ import QtQuick
 QtObject {
     property var themes: {
         return {
+            "zaaz": {
+                "main100": "#DCEBFF",
+                "main200": "#B8D7FF",
+                "main300": "#8FC0FF",
+                "main500": "#2A8CFF",
+                "main600": "#1670DE",
+                "main700": "#0F5AB8"
+            },
             "orange": {
                 "main100": "#FFEACB",
                 "main200": "#FFD098",
