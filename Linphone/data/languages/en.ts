@@ -915,7 +915,7 @@
         <location filename="../../view/Control/Popup/Dialog/AuthenticationDialog.qml" line="99"/>
         <source>assistant_account_login</source>
         <extracomment>Connexion</extracomment>
-        <translation>Connection</translation>
+        <translation>Log in</translation>
     </message>
     <message>
         <location filename="../../view/Control/Popup/Dialog/AuthenticationDialog.qml" line="107"/>
@@ -4971,7 +4971,7 @@ Expiration : %1</translation>
         <location filename="../../view/Control/Form/Login/LoginForm.qml" line="78"/>
         <source>assistant_account_login</source>
         <extracomment>&quot;Connexion&quot;</extracomment>
-        <translation>Connection</translation>
+        <translation>Log in</translation>
     </message>
     <message>
         <location filename="../../view/Control/Form/Login/LoginForm.qml" line="117"/>
@@ -5050,7 +5050,7 @@ Expiration : %1</translation>
         <location filename="../../view/Page/Form/Login/LoginPage.qml" line="60"/>
         <source>assistant_account_login</source>
         <extracomment>Connexion</extracomment>
-        <translation>Connection</translation>
+        <translation>Log in</translation>
     </message>
     <message>
         <location filename="../../view/Page/Form/Login/LoginPage.qml" line="78"/>
@@ -6793,7 +6793,7 @@ Expiration : %1</translation>
     <message>
         <location filename="../../view/Page/Form/Register/RegisterPage.qml" line="119"/>
         <source>assistant_account_login</source>
-        <translation>Connection</translation>
+        <translation>Log in</translation>
     </message>
     <message>
         <location filename="../../view/Page/Form/Register/RegisterPage.qml" line="141"/>
@@ -7014,7 +7014,7 @@ To enable them in a commercial project, please contact us.</translation>
         <location filename="../../view/Page/Form/Login/SIPLoginPage.qml" line="304"/>
         <location filename="../../view/Page/Form/Login/SIPLoginPage.qml" line="309"/>
         <source>assistant_account_login</source>
-        <translation>Connection</translation>
+        <translation>Log in</translation>
     </message>
     <message>
         <location filename="../../view/Page/Form/Login/SIPLoginPage.qml" line="360"/>

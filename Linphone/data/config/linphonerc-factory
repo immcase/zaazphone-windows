@@ -31,7 +31,7 @@ accept_any_encryption=1
 
 [sip]
 # Do not listen on fixed SIP ports: another SIP phone may run on the same PC
-sip_udp_port=-2
+sip_port=-2
 sip_tcp_port=-2
 sip_tls_port=-2
 auto_answer_replacing_calls=1
