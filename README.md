@@ -1,3 +1,9 @@
+> **ZaazPhone for Windows** is ZaazTech's modified version of [linphone-desktop](https://github.com/BelledonneCommunications/linphone-desktop) 6.2.6
+> (© Belledonne Communications), modified since 2026-12-30 and published under the same licence, GPLv3 (LICENSE.txt).
+> It is not made or supported by Belledonne Communications. The changes and the build are described in [ZAAZ.md](ZAAZ.md).
+> It uses the unmodified Linphone SDK 5.5.50-pre.12+f3ffe2a149 (AGPLv3), whose source is at
+> <https://gitlab.linphone.org/BC/public/linphone-sdk>. The original README follows.
+
 # Linphone Desktop
 
 Linphone is an open source softphone for voice and video over IP calling and instant messaging.

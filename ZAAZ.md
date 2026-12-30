@@ -10,7 +10,7 @@ ZaazTech's modified version of [linphone-desktop](https://github.com/BelledonneC
 - Features are switched in `Linphone/data/config/linphonerc-factory`. Chat is on, meetings are off.
 - Belledonne's addresses are emptied in `Linphone/tool/Constants.hpp`. With no file server, chat sends text only.
 - The notification CLSID in `NotificationActivator.hpp` is ours: never put Linphone's back.
-- Before giving the app to anyone: set `APPLICATION_SOURCE_URL` in `application_info.cmake` to the published source.
+- The source is published at <https://github.com/immcase/zaazphone-windows> (`APPLICATION_SOURCE_URL`). Push there before every release, and tag it.
   The Linphone SDK is AGPLv3 and its source must be offered too.
 - The upstream installer templates (`cmake/install/windows`) take over `sip:`, `sips:`, `tel:` and `callto:`
   for the whole PC. Decide on that before making an installer, ZaazSIP is on the same PCs.

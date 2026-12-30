@@ -6,7 +6,7 @@ set(APPLICATION_VENDOR "ZaazTech")
 set(APPLICATION_BASED_ON "Based on Linphone 6.2.6, modified by ZaazTech")
 set(APPLICATION_UPSTREAM_VENDOR "Belledonne Communications")
 # Set to the published source before giving the app to anyone (GPLv3).
-set(APPLICATION_SOURCE_URL "")
+set(APPLICATION_SOURCE_URL "https://github.com/immcase/zaazphone-windows")
 set(APPLICATION_LICENCE "GNU General Public License V3")
 set(APPLICATION_LICENCE_URL "https://www.gnu.org/licenses/gpl-3.0.html")
 set(APPLICATION_START_LICENCE "2010")
