@@ -69,7 +69,7 @@ bool AccountManager::login(QString username,
 	mustBeInLinphoneThread(log().arg(Q_FUNC_INFO));
 	auto core = CoreModel::getInstance()->getCore();
 	auto factory = linphone::Factory::get();
-	QString assistantFile = (!QString::compare(domain, "sip.linphone.org", Qt::CaseInsensitive) || domain.isEmpty())
+	QString assistantFile = (!QString::compare(domain, Constants::LinphoneDomain, Qt::CaseInsensitive) || domain.isEmpty())
 	                            ? "use-app-sip-account.rc"
 	                            : "use-other-sip-account.rc";
 	auto account = createAccount(assistantFile);
@@ -85,8 +85,8 @@ bool AccountManager::login(QString username,
 	for (auto otherAccount : otherAccounts) {
 		auto otherParams = otherAccount->getParams();
 		if (domain.isEmpty()) {
-			lDebug() << "domain is empty, setting \"sip.linphone.org\" by default";
-			domain = "sip.linphone.org";
+			lDebug() << "domain is empty, setting the default one";
+			domain = Constants::LinphoneDomain;
 		}
 		if (!QString::compare(Utils::coreStringToAppString(otherParams->getIdentityAddress()->getUsername()), username,
 		                      Qt::CaseInsensitive) &&

@@ -100,6 +100,7 @@ AbstractSettingsLayout {
 					}
 				}
 				MediumButton {
+					visible: false // ZaazTech: no log server
 					style: ButtonStyle.tertiary
                     //: "Partager les traces"
                     text: qsTr("settings_debug_share_logs_title")

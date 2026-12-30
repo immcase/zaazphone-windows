@@ -1632,7 +1632,8 @@ QString Utils::getAddressToDisplay(QVariantList addressList, QString filter, QSt
 
 QList<QSharedPointer<DownloadablePayloadTypeCore>> Utils::getDownloadableVideoPayloadTypes() {
 	QList<QSharedPointer<DownloadablePayloadTypeCore>> payloadTypes;
-#if defined(Q_OS_LINUX) || defined(Q_OS_WIN)
+// ZaazTech: off, the Windows download needs bzip2.exe from Belledonne's server.
+#if 0 && (defined(Q_OS_LINUX) || defined(Q_OS_WIN))
 	auto ciscoH264 = DownloadablePayloadTypeCore::create(PayloadTypeCore::Family::Video, "H264",
 	                                                     Constants::H264Description, Constants::PluginUrlH264,
 	                                                     Constants::H264InstallName, Constants::PluginH264Check);

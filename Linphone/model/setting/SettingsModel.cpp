@@ -791,6 +791,7 @@ void SettingsModel::cleanLogs() const {
 void SettingsModel::sendLogs() const {
 	mustBeInLinphoneThread(log().arg(Q_FUNC_INFO));
 	auto core = CoreModel::getInstance()->getCore();
+	if (core->getLogCollectionUploadServerUrl().empty()) return; // ZaazTech: no log server
 	qInfo() << QStringLiteral("Send logs to: `%1` from `%2`.")
 	               .arg(Utils::coreStringToAppString(core->getLogCollectionUploadServerUrl()))
 	               .arg(Utils::coreStringToAppString(core->getLogCollectionPath()));
@@ -952,7 +953,7 @@ QString SettingsModel::getAccountCreatorUrl() const {
 
 QString SettingsModel::getDefaultDomain() const {
 	return Utils::coreStringToAppString(
-	    mConfig->getString(SettingsModel::AppSection, "default_domain", "sip.linphone.org"));
+	    mConfig->getString(SettingsModel::AppSection, "default_domain", Constants::LinphoneDomain));
 }
 
 QString SettingsModel::getCallForwardToAddress() const {

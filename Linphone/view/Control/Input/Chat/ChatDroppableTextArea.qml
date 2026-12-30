@@ -109,6 +109,7 @@ Control.Control {
 					}
 				}
 				BigButton {
+					visible: false // ZaazTech: no file server, text messages only
 					style: ButtonStyle.noBackground
 					icon.source: AppIcons.paperclip
 					Accessible.name: qsTr("chat_attach_file_accessible_name")
@@ -354,7 +355,7 @@ Control.Control {
 	DropArea {
 		anchors.fill: parent
 		keys: [ 'text/uri-list' ]
-		visible: mainItem.dropEnabled
+		visible: false // ZaazTech: no file server, text messages only
 		
 		onDropped: (drop) => {
 			state = ''
