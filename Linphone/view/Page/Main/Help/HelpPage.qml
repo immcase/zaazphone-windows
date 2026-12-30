@@ -86,6 +86,7 @@ AbstractMainPage {
             Layout.topMargin: Utils.getSizeWithScreenRatio(24)
             spacing: Utils.getSizeWithScreenRatio(32)
 			HelpIconLabelButton {
+				visible: ConstantsCpp.PrivatePolicyUrl.length > 0
 				Layout.fillWidth: true
 				iconSource: AppIcons.detective
 				isLink: true
@@ -124,7 +125,7 @@ AbstractMainPage {
 				isLink: true
                 //: "Licences GPLv3"
                 title: qsTr("help_about_gpl_licence_title")
-				subTitle: (copyrightRangeDate || applicationVendor ? '\u00A9 ': '') + (copyrightRangeDate ? copyrightRangeDate : '')+ (applicationVendor ? ' ' + applicationVendor : '')
+				subTitle: applicationBasedOn + '. \u00A9 ' + copyrightRangeDate + ' ' + applicationUpstreamVendor
 				onClicked: {
 					rightPanelStackView.clear()
 					Qt.openUrlExternally(applicationLicenceUrl)
@@ -135,11 +136,11 @@ AbstractMainPage {
 				iconSource: AppIcons.world
 				isLink: true
 				titleLineCount: 2
-                //: "Contribuer à la traduction de %1"
-                title: qsTr("help_about_contribute_translations_title").arg(applicationName)
+				title: qsTr("Source code")
+				subTitle: applicationSourceUrl.length > 0 ? applicationSourceUrl : qsTr("Link not set yet")
 				onClicked: {
 					rightPanelStackView.clear()
-					Qt.openUrlExternally(ConstantsCpp.TranslationUrl)
+					if (applicationSourceUrl.length > 0) Qt.openUrlExternally(applicationSourceUrl)
 				}
 			}
 		}

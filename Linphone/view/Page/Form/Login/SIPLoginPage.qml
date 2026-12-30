@@ -42,8 +42,7 @@ LoginLayout {
 			Text {
                 Accessible.role: Accessible.Heading
                 Accessible.name: text
-                //: Compte SIP tiers
-                text: qsTr("assistant_login_third_party_sip_account_title")
+                text: qsTr("assistant_account_login")
 				font {
                     pixelSize: Typography.h1.pixelSize
                     weight: Typography.h1.weight

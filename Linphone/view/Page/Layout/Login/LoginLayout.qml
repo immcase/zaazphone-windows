@@ -88,6 +88,7 @@ Rectangle {
                 spacing: Utils.getSizeWithScreenRatio(17)
 				Layout.alignment: Qt.AlignTop | Qt.AlignLeft
 				AboutLine {
+					visible: ConstantsCpp.PrivatePolicyUrl.length > 0
 					imageSource: AppIcons.detective
                     //: "Politique de confidentialité"
                     title: qsTr("help_about_privacy_policy_title")
@@ -112,7 +113,14 @@ Rectangle {
 					imageSource: AppIcons.copyright
                     //: "Copyright
                     title: qsTr("help_about_copyright_title")
-					text: applicationVendor
+					text: applicationBasedOn + "\n\u00A9 " + copyrightRangeDate + " " + applicationUpstreamVendor
+				}
+				AboutLine {
+					imageSource: AppIcons.world
+					title: qsTr("Source code")
+					text: applicationSourceUrl.length > 0 ? applicationSourceUrl : qsTr("Link not set yet")
+					enableMouseArea: applicationSourceUrl.length > 0
+					onContentClicked: Qt.openUrlExternally(applicationSourceUrl)
 				}
 				Item {
 					// Item to shift close button
