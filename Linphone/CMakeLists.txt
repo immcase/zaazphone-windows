@@ -99,6 +99,9 @@ execute_process(
     OUTPUT_VARIABLE LINPHONESDK_VERSION
     OUTPUT_STRIP_TRAILING_WHITESPACE
 )
+if(ZAAZ_SDK_VERSION) # ZaazTech: prebuilt SDK, the command above describes our own repository
+	set(LINPHONESDK_VERSION "${ZAAZ_SDK_VERSION}")
+endif()
 
 include(application_info.cmake)
 string(TIMESTAMP CURRENT_YEAR "%Y")
