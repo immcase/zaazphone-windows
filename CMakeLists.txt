@@ -73,8 +73,8 @@ set(CMAKE_INSTALL_PREFIX "${APPLICATION_OUTPUT_DIR}")
 
 # ZaazTech: the only place where the product is named. The executable name is also the settings folder,
 # the single-instance key and the URI scheme prefix: do not change it once the app has been released.
-set(LINPHONEAPP_APPLICATION_NAME "ZaazPhoneSip" CACHE STRING "Application name" )
-set(LINPHONEAPP_EXECUTABLE_NAME "zaazphonesip" CACHE STRING "Executable name" )
+set(LINPHONEAPP_APPLICATION_NAME "ZaazPhone" CACHE STRING "Application name" )
+set(LINPHONEAPP_EXECUTABLE_NAME "zaazphone" CACHE STRING "Executable name" )
 
 # Include application_info.cmake here as the LINPHONEAPP_APPLICATION_NAME variable must be known as it is set to the APPLICATION_NAME variable.
 include(Linphone/application_info.cmake)

@@ -47,7 +47,7 @@ ec_calibrator_cool_tones=1
 ec_filter=MSWebRTCAEC
 
 [ui]
-# ZaazPhoneSip: only standard SIP accounts, no Linphone account nor conference server. Chat stays on (SIP MESSAGE).
+# ZaazTech: only standard SIP accounts, no Linphone account nor conference server. Chat stays on (SIP MESSAGE).
 assistant_go_directly_to_third_party_sip_account_login=1
 assistant_third_party_sip_account_domain=voice.zaaz.app
 assistant_third_party_sip_account_transport=TLS
