@@ -779,6 +779,9 @@ void App::initCore() {
 #else
 					mEngine->rootContext()->setContextProperty("copyrightRangeDate", "");
 #endif
+			    mEngine->rootContext()->setContextProperty("applicationBasedOn", APPLICATION_BASED_ON);
+			    mEngine->rootContext()->setContextProperty("applicationUpstreamVendor", APPLICATION_UPSTREAM_VENDOR);
+			    mEngine->rootContext()->setContextProperty("applicationSourceUrl", APPLICATION_SOURCE_URL);
 			    mEngine->rootContext()->setContextProperty("applicationName", APPLICATION_NAME);
 			    mEngine->rootContext()->setContextProperty("executableName", EXECUTABLE_NAME);
 			    mEngine->rootContext()->setContextProperty("FocusNavigator", new FocusNavigator(mEngine));

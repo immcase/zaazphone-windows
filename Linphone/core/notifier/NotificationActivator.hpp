@@ -24,7 +24,7 @@ using Microsoft::WRL::ClassicCom;
 using Microsoft::WRL::RuntimeClass;
 using Microsoft::WRL::RuntimeClassFlags;
 
-class DECLSPEC_UUID("FC946101-E4AB-4EA4-BC2E-C7F4D72B89AC") NotificationActivator
+class DECLSPEC_UUID("28445812-BBCA-4E48-9722-02568E07288E") NotificationActivator
     : public Microsoft::WRL::RuntimeClass<Microsoft::WRL::RuntimeClassFlags<Microsoft::WRL::ClassicCom>,
                                           INotificationActivationCallback> {
 
